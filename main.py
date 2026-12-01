@@ -14,13 +14,16 @@ dna_input = input("DNA sequence: ").upper()
 # main transcription function 
 def transcribe(dna): 
     rna = ""
+
     # iterates through DNA to find its corresponding RNA nucleotide
     for nucleotide in dna: 
         if nucleotide in transcription_dictionary: 
             rna += transcription_dictionary[nucleotide]
+
         else: # returns invalid nucleotide if found
             print("Invalid Nucleotide:", nucleotide)
             return ""
+        
     return rna 
 
 
