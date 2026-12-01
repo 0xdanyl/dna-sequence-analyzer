@@ -12,9 +12,9 @@ Transcription is a process where RNA polymerase synthesizes RNA using a template
 ### Executing the Program 
 
 Run the following command from the project directory:
-'''
+```
 python3 main.py
-'''
+```
 
 ## Limitations
 
