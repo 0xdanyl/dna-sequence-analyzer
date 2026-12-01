@@ -26,3 +26,7 @@ The current version of this program is an extremely simplified representation of
 * FASTA file support
 * Data visualization
 * MORE!
+
+## Video Explanation 
+
+[Visit YouTube](https://www.youtube.com/watch?v=TlseTJyWBv0)
